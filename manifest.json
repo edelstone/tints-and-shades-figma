@@ -2,7 +2,9 @@
   "name": "Tint & Shade Generator",
   "id": "1580658889126377365",
   "api": "1.0.0",
-  "editorType": ["figma"],
+  "editorType": [
+    "figma"
+  ],
   "main": "code.js",
   "ui": "ui.html",
   "relaunchButtons": [
@@ -13,6 +15,9 @@
   ],
   "documentAccess": "dynamic-page",
   "networkAccess": {
-    "allowedDomains": ["none"]
+    "allowedDomains": [
+      "https://fonts.googleapis.com",
+      "https://fonts.gstatic.com"
+    ]
   }
 }
